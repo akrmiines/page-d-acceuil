@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learning Platform</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .hero {
+            background: url('hero-image.jpg') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .features, .courses, .testimonials {
+            padding: 20px;
+        }
+        .feature, .course, .testimonial {
+            margin-bottom: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+        }
+        @media (min-width: 600px) {
+            .features, .courses, .testimonials {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+            }
+            .feature, .course, .testimonial {
+                flex: 1 1 30%;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>E-Learning Platform</h1>
+    </header>
+    <div class="hero">
+        <h2>Learn Anytime, Anywhere</h2>
+    </div>
+    <section class="features">
+        <h2>Features</h2>
+        <div class="feature">
+            <h3>Interactive Courses</h3>
+            <p>Engaging content designed to keep you motivated.</p>
+        </div>
+        <div class="feature">
+            <h3>Expert Instructors</h3>
+            <p>Learn from industry leaders and professionals.</p>
+        </div>
+        <div class="feature">
+            <h3>Flexible Learning</h3>
+            <p>Study at your own pace and schedule.</p>
+        </div>
+    </section>
+    <section class="courses">
+        <h2>Course Previews</h2>
+        <div class="course">
+            <h3>Web Development</h3>
+            <p>Master the art of building websites.</p>
+        </div>
+        <div class="course">
+            <h3>Data Science</h3>
+            <p>Unlock the secrets of data analysis.</p>
+        </div>
+        <div class="course">
+            <h3>Digital Marketing</h3>
+            <p>Learn how to market your skills online.</p>
+        </div>
+    </section>
+    <section class="testimonials">
+        <h2>What Our Students Say</h2>
+        <div class="testimonial">
+            <p>"This platform changed my life! I gained so many skills!" - Student A</p>
+        </div>
+        <div class="testimonial">
+            <p>"The courses are extremely well structured and informative." - Student B</p>
+        </div>
+        <div class="testimonial">
+            <p>"I would recommend this to anyone looking to learn!" - Student C</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 E-Learning Platform</p>
+    </footer>
+</body>
+</html>
